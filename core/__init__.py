@@ -1,0 +1,1 @@
+# OutlookDeDupe - Core package
